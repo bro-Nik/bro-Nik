@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello, I'm Nikita 👋  
+**Python Developer**
 
-<!--
-**bro-Nik/bro-Nik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Stack
+Python • FastAPI • Flask • React • PostgreSQL • Docker
 
-Here are some ideas to get you started:
+## Current project
+Building **[Portfolio Platform](https://github.com/bro-Nik/portfolio-platform)** — a microservices ecosystem for managing digital investments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## My contacts:
+- Telegram: [@NikitaNano](https://t.me/NikitaNano)
+- Gmail: [mr.nik2014@gmail.com](mr.nik2014@gmail.com)
